@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuarios xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="usuarios.xsd">
+
+    <usuario>
+        <nombreUsuario>daniel23</nombreUsuario>
+        <email>danielortiz@gmail.com</email>
+        <telefono>654 789 321</telefono>
+        <codigoPostal>41300</codigoPostal>
+        <contrasena>Sevilla26@</contrasena>
+    </usuario>
+
+    <usuario>
+        <nombreUsuario>marcosmartinez</nombreUsuario>
+        <email>marcosmartinez@eusa.es</email>
+        <telefono>954 258 741</telefono>
+        <codigoPostal>41015</codigoPostal>
+        <contrasena>betis2020?</contrasena>
+    </usuario>
+
+</usuarios>

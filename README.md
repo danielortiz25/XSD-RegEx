@@ -1,2 +1,0 @@
-# XSD-RegEx
-AF Individual UD05.1.: XSD + RegEx
